@@ -1,7 +1,13 @@
-﻿{
+{
   "pack": {
-	"min_format": [71,0],
-	"max_format": [107,1],
-    "description": "§4Locutus Crafting Recipes v2.6.4"
+    "min_format": [
+      121,
+      0
+    ],
+    "max_format": [
+      121,
+      0
+    ],
+    "description": "§4Locutus Crafting Recipes v2.6.5"
   }
 }
